@@ -1,4 +1,5 @@
 {
+  "$schema": "https://tinkerglass.org/contract/mod.schema.json",
   "schema": 3,
   "platforms": {
     "zv902": "1.0.1600"
@@ -8,12 +9,23 @@
   "name": "Template",
   "version": "1.0.2",
   "summary": "Starting point for new mods: a setting, a libc hook, a menu entry and a row on Home.",
+  "description": "A minimal standalone tinkerglass mod showing how to read settings, interpose a libc call inside dji_glasses, register a More-menu callback, and publish live status to the goggles' Home screen and mod page.",
+  "authors": [
+    {
+      "name": "tinkerglass",
+      "github": "https://github.com/tinkerglass-org"
+    }
+  ],
   "license": "AGPL-3.0-or-later",
   "maturity": "alpha",
   "default": false,
   "requires": {
     "core.menu": "^1.0.0"
   },
+  "capabilities": [
+    "interposes open() in dji_glasses to log UI bitmap opens when enabled",
+    "adds a Template entry to the More menu and a live status row on Home"
+  ],
   "build": {
     "preload": {
       "src": [
@@ -28,7 +40,8 @@
     "watch_opens": {
       "type": "bool",
       "label": "Log opens of UI pictures",
-      "default": false
+      "default": false,
+      "help": "Write a debug log line whenever the stock UI opens an extern_bitmap file."
     }
   },
   "home": {

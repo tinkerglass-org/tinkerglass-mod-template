@@ -1,17 +1,18 @@
 /*
- * template — the smallest useful tinkerglass mod. Copy this folder to
- * mods/<your_id>/, rename the id in mod.json and TG_MOD, then `./tg dev build`
- * and `./tg dev push <your_id>` to try it on the goggles (RAM only, gone after a
+ * template — a minimal standalone tinkerglass mod. Create a repository from
+ * this template (or clone it into tinkerglass/mods-external/<your_id>/),
+ * update "id" in mod.json and TG_MOD below, then run `./tg dev build` and
+ * `./tg dev push <your_id>` to try it on the goggles (RAM only, gone after a
  * reboot).
  *
  * It shows the things most mods need:
- *   - reading a setting from config/<id>.conf (edited in the web app),
+ *   - reading a setting from config/<id>.conf (edited on the goggles or web app),
  *   - interposing a libc function (here: logging when a file is opened),
  *   - adding a More-menu entry with a C callback through the menu service,
  *   - a row on the goggles' Home: mod.json "home" declares it, the status file
- *     written here fills it (docs/mods.md, Home).
- *   (Entries that just start a binary need no C at all: see "menu" in a
- *   mod.json such as mods/pcdisplay.)
+ *     written here fills it (docs/mods.md#home).
+ *   (Entries that just start a binary need no C at all: see "menu" in
+ *   docs/mods.md or tinkerglass-mod-pcdisplay.)
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
