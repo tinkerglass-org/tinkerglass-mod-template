@@ -58,13 +58,14 @@ To build a standalone marketplace release archive (`out/tinkerglass-mod.zip`) lo
    ```
 
    CI validates `mod.json`, builds `tinkerglass-mod.zip` (including any `web.panel`), attaches a GitHub Actions build-provenance attestation, publishes the GitHub release, and announces it to `https://api.tinkerglass.org`.
+4. **Get listed:** open a [Mod review](https://github.com/tinkerglass-org/tinkerglass-mods/issues/new?template=mod-review.yml) issue in tinkerglass-mods with the release link.
 
 ### Trust and visibility
 
 By default, the tinkerglass web app and CLI only list and install mods built in `tinkerglass-org` or attested by tinkerglass maintainers.
 
 - Anyone can test or install third-party mods immediately by enabling **Developer mode → Show and install untrusted mods** in the web app (or passing `--allow-untrusted` to `./tg mod`).
-- Maintainers can vouch for a third-party release with `./tg mod attest <repository-url>`, which makes that release trusted in the default catalog.
+- A maintainer attests a release after reviewing it; request that in [tinkerglass-mods](https://github.com/tinkerglass-org/tinkerglass-mods).
 - Mods can also be added to the [`tinkerglass-org`](https://github.com/tinkerglass-org) GitHub organization on request so their releases are trusted by default.
 
 ## Further reading
