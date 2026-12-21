@@ -32,7 +32,7 @@ External checkouts in `mods-external/` are picked up automatically regardless of
 
 ```sh
 ./tg dev build                     # compile platform + local mods in mods-external/
-./tg dev push <your_id>            # RAM install on the goggles (gone after a reboot)
+./tg dev push <your_id>            # review, then install on the goggles
 ./tg logs -f --mod <your_id>       # follow your mod's logs
 ./tg web                           # local web app with live rebuilds of mods-external/
 ```
