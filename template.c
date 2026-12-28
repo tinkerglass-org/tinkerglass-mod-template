@@ -2,8 +2,7 @@
  * template — a minimal standalone tinkerglass mod. Create a repository from
  * this template (or clone it into tinkerglass/mods-external/<your_id>/),
  * update "id" in mod.json and TG_MOD below, then run `./tg dev build` and
- * `./tg dev push <your_id>` to try it on the goggles (RAM only, gone after a
- * reboot).
+ * `./tg dev push <your_id>` to install it on the goggles.
  *
  * It shows the things most mods need:
  *   - reading a setting from config/<id>.conf (edited on the goggles or web app),
